@@ -596,7 +596,9 @@
       ],
       "monitoring_priorities": [],
       "outlook": ""
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-23T20:00:00+00:00",
       "header": "Monday, November 23, 2026's Report",
@@ -695,9 +697,7 @@
       ],
       "monitoring_priorities": [],
       "outlook": ""
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-22T20:00:00+00:00",
       "header": "Sunday, November 22, 2026's Report",
@@ -2177,7 +2177,9 @@
         "AI power and critical-mineral news flow; hyperscaler capex commentary."
       ],
       "outlook": ""
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-07T20:00:00+00:00",
       "header": "Saturday, November 7, 2026's Report",
@@ -2268,9 +2270,7 @@
       ],
       "monitoring_priorities": [],
       "outlook": ""
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-06T20:00:00+00:00",
       "header": "Friday, November 6, 2026's Report",
