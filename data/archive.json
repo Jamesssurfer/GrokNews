@@ -1,6 +1,105 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-10T20:00:00+00:00",
+      "header": "Thursday, December 10, 2026's Report",
+      "headline": "Daily macro and geopolitical brief",
+      "summary": "",
+      "sections": [
+        {
+          "number": 1,
+          "title": "Geopolitics – Key Flashpoints",
+          "subsections": [
+            {
+              "title": "U.S.-China relations / Trump-Xi follow-ups",
+              "text": "The U.S.-China trade truce (originating from the October 2025 Busan framework and extended at the September 2026 Washington summit) expires on 10 January 2027. Working-level talks remain deadlocked ahead of the planned Trump-Xi meeting on the sidelines of the G20 summit in Miami (14–15 December). Sources indicate limited progress on tariffs, rare earths, investment, semiconductors, and AI, with some U.S. hardliners arguing that temporary Chinese easing of rare-earth restrictions has bought enough time for diversification, making a further extension unnecessary. Prior 2026 summits (Beijing in May, Washington in September, APEC in Shenzhen in November) produced modest tariff relief on non-sensitive goods, a U.S.-China Board of Trade/Investment, and the launch of an AI/“super intelligence” dialogue, but left core issues (Taiwan, export controls, full rare-earth flows) unresolved. Chinese naval activity across the first island chain has remained elevated, and Beijing’s trade surplus continues to expand. The Miami summit is widely expected to emphasize relationship management over breakthroughs."
+            },
+            {
+              "title": "U.S.-Iran conflict & Middle East (including Houthis)",
+              "text": "The U.S.-Israeli war with Iran, launched on 28 February 2026, remains in a volatile stalemate described as “neither war nor peace.” A U.S. naval blockade continues to constrain Iranian oil exports, while intermittent attacks on shipping in and around the Strait of Hormuz (missiles, drones, and mines) persist, alongside Houthi strikes on Saudi targets (including recent drone/missile attacks on gas facilities and Riyadh’s Kingdom Tower). Iranian munitions stocks and U.S. precision munitions have both been depleted; U.S. posture has shifted more toward defense and deterrence. Negotiations via intermediaries continue but positions remain far apart (U.S. demands on nuclear limits, missiles, and proxies versus Iranian insistence on blockade relief). Russia and China have offered only diplomatic support. Houthi control of portions of the Red Sea coast adds a second chokepoint risk at Bab al-Mandeb. No clear endgame has emerged."
+            },
+            {
+              "title": "Ukraine-Russia",
+              "text": "President Putin stated on 9 December that Russia expects to take all of Ukraine’s Zaporizhzhia region and prioritizes the remainder of Donetsk, with Russian military claims of control over towns such as Orikhiv and proximity to Zaporizhzhia city. Ukrainian and Western assessments dispute the scale of Russian advances (Russian claims of >8,000 km² taken in 2026 versus lower Ukrainian figures). Daily combat engagements remain high (~149 reported recently), with continued Russian missile/drone strikes on energy and industrial targets. North Korean troop contributions and Russian-Iranian defense ties have been highlighted by Zelenskyy. U.S.-brokered talks are stalled; hopes for a large-scale prisoner exchange by Christmas persist but lack confirmed timelines. Russian drones continue to probe NATO airspace limits."
+            }
+          ],
+          "text": ""
+        },
+        {
+          "number": 2,
+          "title": "Trade Wars & Tariffs",
+          "subsections": [
+            {
+              "title": "",
+              "text": "The U.S.-China tariff truce remains in place until 10 January 2027, with overall U.S. tariffs on Chinese goods around 47%. China has extended the suspension of additional rare-earth export controls in line with the September extension, and the U.S. has prolonged certain tariff exclusions and suspended Section 301 port fees. Negotiations for a further extension or broader package are deadlocked, complicated by semiconductor export controls, AI security concerns, and incomplete Chinese delivery on agricultural and critical-mineral commitments. China’s trade surplus has reached a record ~$1.16 trillion. A collapse of the truce would risk U.S. tariffs rising further (potentially toward 40% on additional tranches). The Miami summit is the near-term focal point; markets and analysts largely expect at least a short rollover to avoid mutual escalation, though hardliners on both sides retain leverage."
+            }
+          ],
+          "text": "The U.S.-China tariff truce remains in place until 10 January 2027, with overall U.S. tariffs on Chinese goods around 47%. China has extended the suspension of additional rare-earth export controls in line with the September extension, and the U.S. has prolonged certain tariff exclusions and suspended Section 301 port fees. Negotiations for a further extension or broader package are deadlocked, complicated by semiconductor export controls, AI security concerns, and incomplete Chinese delivery on agricultural and critical-mineral commitments. China’s trade surplus has reached a record ~$1.16 trillion. A collapse of the truce would risk U.S. tariffs rising further (potentially toward 40% on additional tranches). The Miami summit is the near-term focal point; markets and analysts largely expect at least a short rollover to avoid mutual escalation, though hardliners on both sides retain leverage."
+        },
+        {
+          "number": 3,
+          "title": "Macro Currency Interventions",
+          "subsections": [
+            {
+              "title": "",
+              "text": "The Japanese yen continues to weaken, trading near 161 per dollar (recently as high as 161.2–161.5), within the zone that previously triggered intervention. Japan has spent a record ~¥27 trillion (~$168–179 billion) intervening in 2026, including a rare coordinated Japan-U.S. action in late July. Effects have largely unwound, driven by the U.S.-Japan rate differential amid a more hawkish Federal Reserve. Authorities have adjusted tactics (less predictable timing, less reliance on traditional verbal warnings) and reserves have declined. Unilateral intervention remains possible if the yen weakens substantially further, but officials note limited effectiveness without U.S. participation or a narrowing of rate gaps. The Bank of Japan is widely expected to raise its policy rate by 25 bp to 1.50% at its 17–18 December meeting (current rate 1.25%). Broader trends show divergence: the Fed is hiking, the ECB holds at 2.50% (deposit facility) with a possible modest hike later, and the BOJ is normalizing slowly."
+            }
+          ],
+          "text": "The Japanese yen continues to weaken, trading near 161 per dollar (recently as high as 161.2–161.5), within the zone that previously triggered intervention. Japan has spent a record ~¥27 trillion (~$168–179 billion) intervening in 2026, including a rare coordinated Japan-U.S. action in late July. Effects have largely unwound, driven by the U.S.-Japan rate differential amid a more hawkish Federal Reserve. Authorities have adjusted tactics (less predictable timing, less reliance on traditional verbal warnings) and reserves have declined. Unilateral intervention remains possible if the yen weakens substantially further, but officials note limited effectiveness without U.S. participation or a narrowing of rate gaps. The Bank of Japan is widely expected to raise its policy rate by 25 bp to 1.50% at its 17–18 December meeting (current rate 1.25%). Broader trends show divergence: the Fed is hiking, the ECB holds at 2.50% (deposit facility) with a possible modest hike later, and the BOJ is normalizing slowly."
+        },
+        {
+          "number": 4,
+          "title": "Energy Markets & Oil Prices",
+          "subsections": [
+            {
+              "title": "",
+              "text": "Brent crude is trading near $90–91 per barrel and WTI near $82–83, supported by ongoing shipping risks. Recent attacks have targeted tankers and an LNG carrier in/near the Strait of Hormuz, while Houthis continue strikes on Saudi infrastructure. Traffic through Hormuz remains well below pre-war levels, though Gulf producers have partially restored flows via ship-to-ship transfers outside the strait. Countervailing pressures include rising U.S. crude inventories (fifth consecutive weekly build in some reports), IEA and other forecasts of a return to surplus in Q4 2026 and larger surplus in 2027, and OPEC+ holding quotas steady into 2027. The risk premium is elevated but contained; upside risks center on further Hormuz disruption or Red Sea escalation, while downside risks stem from surplus expectations and any de-escalation. Short-term outlook is range-bound with a geopolitical floor."
+            }
+          ],
+          "text": "Brent crude is trading near $90–91 per barrel and WTI near $82–83, supported by ongoing shipping risks. Recent attacks have targeted tankers and an LNG carrier in/near the Strait of Hormuz, while Houthis continue strikes on Saudi infrastructure. Traffic through Hormuz remains well below pre-war levels, though Gulf producers have partially restored flows via ship-to-ship transfers outside the strait. Countervailing pressures include rising U.S. crude inventories (fifth consecutive weekly build in some reports), IEA and other forecasts of a return to surplus in Q4 2026 and larger surplus in 2027, and OPEC+ holding quotas steady into 2027. The risk premium is elevated but contained; upside risks center on further Hormuz disruption or Red Sea escalation, while downside risks stem from surplus expectations and any de-escalation. Short-term outlook is range-bound with a geopolitical floor."
+        },
+        {
+          "number": 5,
+          "title": "Inflation, Monetary Policy & Bond Markets",
+          "subsections": [
+            {
+              "title": "",
+              "text": "The Federal Reserve raised the federal funds target range by 25 bp to 4.00–4.25% on 9 December (unanimous vote), citing elevated inflation. New projections show at least another 50 bp of hikes in 2027 (with some officials seeing 75 bp), and inflation is not expected to return to the 2% target until 2029. Recent PCE readings were around 3.7–3.8% headline and 3.3% core. Chair Kevin Warsh emphasized that inflation remains too high. The 10-year Treasury yield closed near 4.92% on 9 December (down from ~5.01% prior), with the 2-year around 4.8%; the curve flattened modestly. CPI data for November is due today (10 December). The ECB holds its deposit rate at 2.50% (next decision 17 December); the BOJ is at 1.25% with a hike expected next week. Persistent energy and services inflation, plus fiscal/geopolitical pressures, keep global policy rates higher for longer."
+            }
+          ],
+          "text": "The Federal Reserve raised the federal funds target range by 25 bp to 4.00–4.25% on 9 December (unanimous vote), citing elevated inflation. New projections show at least another 50 bp of hikes in 2027 (with some officials seeing 75 bp), and inflation is not expected to return to the 2% target until 2029. Recent PCE readings were around 3.7–3.8% headline and 3.3% core. Chair Kevin Warsh emphasized that inflation remains too high. The 10-year Treasury yield closed near 4.92% on 9 December (down from ~5.01% prior), with the 2-year around 4.8%; the curve flattened modestly. CPI data for November is due today (10 December). The ECB holds its deposit rate at 2.50% (next decision 17 December); the BOJ is at 1.25% with a hike expected next week. Persistent energy and services inflation, plus fiscal/geopolitical pressures, keep global policy rates higher for longer."
+        },
+        {
+          "number": 6,
+          "title": "AI Capex Boom & Supply-Chain Risks",
+          "subsections": [
+            {
+              "title": "",
+              "text": "Hyperscaler and neocloud AI-related capex remains massive (on track for ~$800 billion+ in 2026 for major players, with 2027 estimates in the $1.1–1.5 trillion range before recent downward revisions). Growth in AI server shipments is still strong but has been trimmed for 2027–28 amid tighter U.S. export controls, post-midterm regulatory risks to data-center construction in some U.S. states, financing strains (heavy debt issuance, elevated CDS on some neoclouds), and physical bottlenecks. Critical constraints include high-bandwidth memory (HBM largely sold out into 2027; prices expected to rise sharply), advanced-node wafer capacity, advanced packaging, power/grid connections (shortfalls emerging from 2028), transformers, and rare earths/magnets (China retains dominant control, with licensing risks). Export controls are accelerating Chinese self-reliance efforts while raising costs and delays elsewhere. Concentration risks in chips, packaging, power, and critical minerals remain elevated; any slowdown in financing or demand could cascade through the supply chain."
+            }
+          ],
+          "text": "Hyperscaler and neocloud AI-related capex remains massive (on track for ~$800 billion+ in 2026 for major players, with 2027 estimates in the $1.1–1.5 trillion range before recent downward revisions). Growth in AI server shipments is still strong but has been trimmed for 2027–28 amid tighter U.S. export controls, post-midterm regulatory risks to data-center construction in some U.S. states, financing strains (heavy debt issuance, elevated CDS on some neoclouds), and physical bottlenecks. Critical constraints include high-bandwidth memory (HBM largely sold out into 2027; prices expected to rise sharply), advanced-node wafer capacity, advanced packaging, power/grid connections (shortfalls emerging from 2028), transformers, and rare earths/magnets (China retains dominant control, with licensing risks). Export controls are accelerating Chinese self-reliance efforts while raising costs and delays elsewhere. Concentration risks in chips, packaging, power, and critical minerals remain elevated; any slowdown in financing or demand could cascade through the supply chain."
+        },
+        {
+          "number": 7,
+          "title": "Interconnections & Monitoring Priorities",
+          "subsections": [
+            {
+              "title": "",
+              "text": "Geopolitical flashpoints (Hormuz shipping, rare-earth flows, Ukraine energy strikes) directly feed energy prices and inflation, constraining central banks’ ability to ease and supporting higher-for-longer rates. Elevated U.S. rates pressure the yen and other currencies, while trade-truce uncertainty and export controls amplify AI supply-chain vulnerabilities (chips + rare earths + power). Higher oil and inflation in turn raise fiscal and political costs of prolonged conflicts. AI capex supports growth and productivity but risks financial excess and concentrated chokepoints that could be weaponized geopolitically."
+            },
+            {
+              "title": "Daily/weekly watchlist",
+              "text": "- Trump-Xi Miami summit (14–15 Dec) and any truce-extension signals. - Hormuz/Houthi attack frequency and shipping volumes. - U.S. CPI (today) and BOJ decision (18 Dec). - Yen levels near 161–163 and any intervention signals. - AI financing indicators (neocloud CDS, hyperscaler debt, HBM pricing) and Chinese rare-earth licensing. - Ukraine front-line claims versus verified advances and energy-infrastructure strikes. This report reflects the latest available information as of early 10 December 2026 and can be updated on request."
+            }
+          ],
+          "text": ""
+        }
+      ],
+      "monitoring_priorities": [],
+      "outlook": ""
+    },
+    {
       "timestamp": "2026-12-09T20:00:00+00:00",
       "header": "Wednesday, December 9, 2026's Report",
       "headline": "Daily macro and geopolitical brief",
@@ -576,7 +675,9 @@
       ],
       "monitoring_priorities": [],
       "outlook": ""
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-03T20:00:00+00:00",
       "header": "Thursday, December 3, 2026's Report",
@@ -675,9 +776,7 @@
       ],
       "monitoring_priorities": [],
       "outlook": ""
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-02T20:00:00+00:00",
       "header": "Wednesday, December 2, 2026's Report",
@@ -2073,7 +2172,9 @@
         "Chinese rare-earth export volumes and compliance metrics."
       ],
       "outlook": ""
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-17T20:00:00+00:00",
       "header": "Tuesday, November 17, 2026's Report",
@@ -2180,9 +2281,7 @@
         "Hyperscaler and memory-supplier commentary on 2026–27 capacity and power constraints."
       ],
       "outlook": ""
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-16T20:00:00+00:00",
       "header": "Monday, November 16, 2026's Report",
