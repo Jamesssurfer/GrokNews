@@ -1,5 +1,115 @@
 [
   {
+    "timestamp": "2026-12-29T20:00:00+00:00",
+    "header": "Tuesday, December 29, 2026's Report",
+    "headline": "Daily macro and geopolitical brief",
+    "summary": "",
+    "sections": [
+      {
+        "number": 1,
+        "title": "Geopolitics – Key Flashpoints",
+        "subsections": [
+          {
+            "title": "U.S.-China relations / Trump-Xi follow-ups",
+            "text": "The U.S. and China agreed to extend their trade truce (originating from the October 2025 Busan agreement) by six months to 10 July 2027. The extension was announced on 23 December by Treasury Secretary Scott Bessent and USTR Jamieson Greer and confirmed by China’s Commerce Ministry the following day. It caps tariffs and preserves Chinese critical-minerals commitments. Trump and Xi met four times in 2026, including at the G20 in Florida and a Miami dinner on 15 December. Chip tensions escalated. Congress passed the Export Control Modernization Act of 2026 (unanimous Senate consent 20 December; 331-0 House vote 21 December). Trump stated he would allow the bill to become law without his signature (expected around 1 January 2027), reversing an earlier indication he would sign it. He called the legislation “misguided” and warned it could damage bilateral ties and raise the risk of Chinese action on Taiwan. Beijing has warned of “resolute countermeasures” and is reportedly considering expanded rare-earth export controls (including potential bans on materials used in foreign chipmaking equipment) in response."
+          },
+          {
+            "title": "U.S.-Iran conflict & Middle East (including Houthis)",
+            "text": "The U.S.-Israel-Iran confrontation that began with strikes in late February 2026 remains in a low-intensity “no war, no peace” phase. Iran maintains pressure on the Strait of Hormuz; commercial shipping is far below pre-conflict levels (roughly 35 daily transits facilitated by U.S. forces in late December versus ~138 previously). Multiple tanker incidents and naval-mine claims were reported over the weekend of 27-28 December. Trump has indicated no immediate plans for new large-scale strikes and that current funding runs roughly through end-January, with a possible decision window in early 2027. Houthi activity continues. Saudi Arabia reported attacks on infrastructure (including a Jeddah power station) and intercepted drones; the Saudi-led coalition has conducted airstrikes on Houthi targets in Yemen. Fighting has spread across multiple fronts in Yemen. New Israeli Prime Minister Gadi Eisenkot was scheduled to meet Trump."
+          },
+          {
+            "title": "Ukraine-Russia",
+            "text": "The first of three U.S.-brokered 48-hour holiday ceasefires (Christmas) largely held without major long-range strikes, though both sides accused each other of thousands of smaller violations (drones, shelling, small-arms fire). Ukraine reported one civilian killed and multiple injured during the pause; Russia rejected calls to extend it into a continuous truce. The next pause is scheduled for New Year (30 December–1 January), followed by Orthodox Christmas (5–7 January). No comprehensive settlement is in place; core disputes over territory (especially Donetsk), NATO membership, and security guarantees remain unresolved."
+          }
+        ],
+        "text": ""
+      },
+      {
+        "number": 2,
+        "title": "Trade Wars & Tariffs",
+        "subsections": [
+          {
+            "title": "",
+            "text": "The U.S.-China trade truce has been extended to 10 July 2027, avoiding an immediate snap-back of steep tariffs (previously reduced under the Busan deal from triple-digit levels). The arrangement maintains Chinese supply commitments on critical minerals. However, the AI-chip export-control legislation creates a fresh flashpoint. China has signaled possible retaliatory rare-earth measures if the bill takes effect. No new broad tariff actions were announced in the final days of December beyond the truce extension itself."
+          }
+        ],
+        "text": "The U.S.-China trade truce has been extended to 10 July 2027, avoiding an immediate snap-back of steep tariffs (previously reduced under the Busan deal from triple-digit levels). The arrangement maintains Chinese supply commitments on critical minerals. However, the AI-chip export-control legislation creates a fresh flashpoint. China has signaled possible retaliatory rare-earth measures if the bill takes effect. No new broad tariff actions were announced in the final days of December beyond the truce extension itself."
+      },
+      {
+        "number": 3,
+        "title": "Macro Currency Interventions",
+        "subsections": [
+          {
+            "title": "",
+            "text": "The Japanese yen has weakened to the 162.5–163 range against the dollar (near multi-month lows and close to the levels that triggered large-scale intervention in July 2026). Thin year-end liquidity and broad dollar strength have contributed. The Bank of Japan raised its policy rate to 1.5% on 18 December (7-2 vote), the highest since 1995, partly citing currency-driven inflation risks. A summary of opinions showed board concern that further yen weakness could push prices higher. Finance Minister Satsuki Katayama has reiterated readiness for “decisive action.” Japan and the U.S. conducted coordinated intervention earlier in 2026 (Japan spent ~¥15.4 trillion in Q3; U.S. participation was confirmed). Markets are on intervention watch, though some analysts note that repeated operations may have diminishing effectiveness given rate differentials. The dollar index is up ~8% year-to-date. Broader central-bank trends: the Fed remains in a tightening bias (see section 5); the ECB has paused after earlier tightening."
+          }
+        ],
+        "text": "The Japanese yen has weakened to the 162.5–163 range against the dollar (near multi-month lows and close to the levels that triggered large-scale intervention in July 2026). Thin year-end liquidity and broad dollar strength have contributed. The Bank of Japan raised its policy rate to 1.5% on 18 December (7-2 vote), the highest since 1995, partly citing currency-driven inflation risks. A summary of opinions showed board concern that further yen weakness could push prices higher. Finance Minister Satsuki Katayama has reiterated readiness for “decisive action.” Japan and the U.S. conducted coordinated intervention earlier in 2026 (Japan spent ~¥15.4 trillion in Q3; U.S. participation was confirmed). Markets are on intervention watch, though some analysts note that repeated operations may have diminishing effectiveness given rate differentials. The dollar index is up ~8% year-to-date. Broader central-bank trends: the Fed remains in a tightening bias (see section 5); the ECB has paused after earlier tightening."
+      },
+      {
+        "number": 4,
+        "title": "Energy Markets & Oil Prices",
+        "subsections": [
+          {
+            "title": "",
+            "text": "Brent crude is trading near $90–91 per barrel and WTI near $80–81 (as of 28 December settlements and early Monday quotes). Prices steadied after earlier declines when Trump signaled no immediate new strikes on Iran, though weekend tanker incidents in the Hormuz area limited downside. Key drivers include persistent (though reduced) disruption to Middle East Gulf flows through the Strait of Hormuz, Houthi/Saudi exchanges, and elevated geopolitical risk premiums. U.S. SPR inventories have fallen to multi-decade lows. Oxford Institute for Energy Studies notes fragile recovery in MEG supplies under “no war, no peace” conditions, with ongoing disruptions expected to ease only gradually. Demand has been weaker than earlier forecasts; the market is projected to move toward a modest surplus in 2027 after a 2026 deficit, with Brent forecasts in the mid-to-high $80s for next year under current assumptions."
+          },
+          {
+            "title": "Short-term outlook",
+            "text": "Prices remain sensitive to any Hormuz escalation, further tanker attacks, or shifts in U.S. policy toward Iran. Year-end thin liquidity amplifies swings. Downside is supported by potential stock rebuilds and non-OPEC+ supply, while upside risks center on renewed supply shocks."
+          }
+        ],
+        "text": ""
+      },
+      {
+        "number": 5,
+        "title": "Inflation, Monetary Policy & Bond Markets",
+        "subsections": [
+          {
+            "title": "",
+            "text": "U.S. core PCE inflation rose to 3.4% year-over-year in November (headline PCE 3.8%), with solid consumer spending and Q3 GDP at a 4.3% annualized pace. The Federal Reserve’s policy rate stands in a 4–4.25% range after a recent hike. Markets are pricing an ~85% probability of another 25 bp increase in January. Treasury yields: the 10-year is around 5.03–5.04%, the 2-year near 4.85%, and the 30-year near 5.43–5.44%. The curve is relatively flat (2s10s ~17–19 bp). Yields held firm despite geopolitical headlines, with the dollar attracting flows instead of Treasuries as a pure safe haven. The strong dollar and elevated real yields reflect the Fed’s stance and solid U.S. growth. BOJ policy rate is 1.5% with further hikes under discussion if inflation persists. ECB rates are around 2.5%. Global bond yields have risen over the year amid higher-for-longer policy expectations."
+          }
+        ],
+        "text": "U.S. core PCE inflation rose to 3.4% year-over-year in November (headline PCE 3.8%), with solid consumer spending and Q3 GDP at a 4.3% annualized pace. The Federal Reserve’s policy rate stands in a 4–4.25% range after a recent hike. Markets are pricing an ~85% probability of another 25 bp increase in January. Treasury yields: the 10-year is around 5.03–5.04%, the 2-year near 4.85%, and the 30-year near 5.43–5.44%. The curve is relatively flat (2s10s ~17–19 bp). Yields held firm despite geopolitical headlines, with the dollar attracting flows instead of Treasuries as a pure safe haven. The strong dollar and elevated real yields reflect the Fed’s stance and solid U.S. growth. BOJ policy rate is 1.5% with further hikes under discussion if inflation persists. ECB rates are around 2.5%. Global bond yields have risen over the year amid higher-for-longer policy expectations."
+      },
+      {
+        "number": 6,
+        "title": "AI Capex Boom & Supply-Chain Risks",
+        "subsections": [
+          {
+            "title": "",
+            "text": "Hyperscaler capital expenditure remains extremely elevated. Combined 2026 guidance from the major U.S. players (Amazon, Alphabet, Meta, Microsoft) is in the $700–725 billion range, up sharply from 2025. This is crowding out other electronics production and straining upstream inputs (advanced packaging, high-purity materials, power infrastructure, and skilled labor). Concentration risks are acute. Advanced packaging (especially CoWoS) has become a primary bottleneck rather than wafer capacity alone. China dominates rare-earth refining (~91% for magnet materials) and sintered magnet production. The new U.S. chip-export legislation and potential Chinese rare-earth countermeasures heighten dual-use supply risks for AI accelerators, chipmaking equipment, and related infrastructure. Memory shortages are expected to worsen into 2027. Power availability, grid connections, and construction labor are additional constraints that could delay data-center deployment. Micron and others have flagged rare-earth access as a manufacturing risk."
+          }
+        ],
+        "text": "Hyperscaler capital expenditure remains extremely elevated. Combined 2026 guidance from the major U.S. players (Amazon, Alphabet, Meta, Microsoft) is in the $700–725 billion range, up sharply from 2025. This is crowding out other electronics production and straining upstream inputs (advanced packaging, high-purity materials, power infrastructure, and skilled labor). Concentration risks are acute. Advanced packaging (especially CoWoS) has become a primary bottleneck rather than wafer capacity alone. China dominates rare-earth refining (~91% for magnet materials) and sintered magnet production. The new U.S. chip-export legislation and potential Chinese rare-earth countermeasures heighten dual-use supply risks for AI accelerators, chipmaking equipment, and related infrastructure. Memory shortages are expected to worsen into 2027. Power availability, grid connections, and construction labor are additional constraints that could delay data-center deployment. Micron and others have flagged rare-earth access as a manufacturing risk."
+      },
+      {
+        "number": 7,
+        "title": "Interconnections & Monitoring Priorities",
+        "subsections": [
+          {
+            "title": "",
+            "text": "The factors are tightly linked. U.S.-China chip and rare-earth tensions directly feed AI supply-chain vulnerabilities and could spill into broader trade if retaliation escalates, while the trade-truce extension provides a temporary buffer. Hormuz disruptions support oil prices and, via inflation and growth channels, influence Fed pricing and the dollar—reinforcing pressure on the yen and BOJ policy. Elevated U.S. yields and a strong dollar tighten global financial conditions, affecting risk assets and emerging-market funding. Geopolitical oil risks and AI-driven power/chip demand compete for the same scarce inputs (energy, materials, capital)."
+          },
+          {
+            "title": "Daily/weekly watchlist",
+            "text": "- Formal status of the U.S. AI-chip export-control legislation and any Chinese rare-earth or magnet response.\n- Strait of Hormuz shipping volumes, tanker incidents, and any shift in Trump’s stated posture on further Iran action.\n- Yen levels and verbal/actual intervention signals from Japanese authorities; BOJ commentary.\n- U.S. January FOMC expectations and incoming inflation/growth data.\n- Ukraine holiday ceasefire compliance and any movement toward longer pauses or substantive talks.\n- Hyperscaler capex updates, advanced-packaging capacity, and rare-earth license renewals. This report reflects the latest available information as of 29 December 2026 and can be updated on request."
+          }
+        ],
+        "text": ""
+      }
+    ],
+    "monitoring_priorities": [
+      "Formal status of the U.S. AI-chip export-control legislation and any Chinese rare-earth or magnet response.",
+      "Strait of Hormuz shipping volumes, tanker incidents, and any shift in Trump’s stated posture on further Iran action.",
+      "Yen levels and verbal/actual intervention signals from Japanese authorities; BOJ commentary.",
+      "U.S. January FOMC expectations and incoming inflation/growth data.",
+      "Ukraine holiday ceasefire compliance and any movement toward longer pauses or substantive talks.",
+      "Hyperscaler capex updates, advanced-packaging capacity, and rare-earth license renewals."
+    ],
+    "outlook": ""
+  },
+  {
     "timestamp": "2026-12-28T20:00:00+00:00",
     "header": "Monday, December 28, 2026's Report",
     "headline": "Daily macro and geopolitical brief",
